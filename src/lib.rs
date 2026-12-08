@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-arbitrum: Arbitrum L2 blockchain model.
 //!
 //! Real implementation: chains, transactions, validation.

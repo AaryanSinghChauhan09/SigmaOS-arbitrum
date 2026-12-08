@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-arbitrum — CLI over the Arbitrum entity store.
 //!
 //! Commands per entity (chain (Chain), transaction (Transaction)):
