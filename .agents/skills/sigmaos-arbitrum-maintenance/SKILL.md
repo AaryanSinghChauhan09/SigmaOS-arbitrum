@@ -1,6 +1,6 @@
 ---
 name: sigmaos-arbitrum-maintenance
-description: Maintain SigmaOS-arbitrum (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-arbitrum (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-arbitrum Maintenance & Parity Skill
