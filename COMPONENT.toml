@@ -3,7 +3,7 @@ name = "SigmaOS-arbitrum"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Arbitrum L2 blockchain model"
 upstream = []
 
 [contract]

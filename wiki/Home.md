@@ -1,6 +1,6 @@
 # SigmaOS-arbitrum
 
-No GitHub description is set; component scope remains unclassified.
+Arbitrum L2 blockchain model.
 
 ## Overview
 
