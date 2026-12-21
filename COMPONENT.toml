@@ -7,7 +7,7 @@ description = "Arbitrum L2 blockchain model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-arbitrum"]
 depends_on = []
 
 [maturity]
