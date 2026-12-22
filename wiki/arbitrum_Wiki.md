@@ -4,7 +4,7 @@ Arbitrum L2 blockchain model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-arbitrum`
 - **Maturity:** Implemented
 - **Language:** rust
 
