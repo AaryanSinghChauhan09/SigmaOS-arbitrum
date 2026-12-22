@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Arbitrum L2 blockchain model.
+- **Description:** Arbitrum L2 blockchain model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-arbitrum` · Version `0.1.0` · Kind `blockchain` · Category `Science`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
